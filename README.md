@@ -9,6 +9,13 @@
 再也不用满屏找光标。键盘路径由 `mouse` 关键词覆盖：手动触发光效、开关晃动检测、
 复制诊断信息。
 
+<details>
+<summary>查看演示视频</summary>
+
+[▶ 打开演示视频](https://github.com/user-attachments/assets/ff8eaf61-d62f-492a-a26f-a29934ef7d65)
+
+</details>
+
 ## 设计目的
 
 多显示器、高 DPI 屏幕下，光标很容易丢失。PowerToys Find My Mouse 这类大型桌面工具

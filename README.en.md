@@ -11,6 +11,13 @@ The beacon **follows the pointer** until you press a mouse button, so a lost
 cursor is impossible to miss. A `mouse` keyword covers the keyboard path:
 trigger the beacon on demand, toggle shake detection, copy diagnostics.
 
+<details>
+<summary>Show demo video</summary>
+
+[▶ Open demo video](https://github.com/user-attachments/assets/ff8eaf61-d62f-492a-a26f-a29934ef7d65)
+
+</details>
+
 ## Purpose
 
 Multi-monitor setups and high-DPI screens make the cursor easy to lose. Big
